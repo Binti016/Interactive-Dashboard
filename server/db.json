@@ -1,0 +1,560 @@
+{
+  "steps": [
+    "Dispensing",
+    "Granulation",
+    "Compression",
+    "Coating",
+    "Blister",
+    "Bottle Filling",
+    "Autocartooning",
+    "Track and Trace"
+  ],
+  "facilities": [
+    "Mirpur PPF",
+    "Mirpur GMF"
+  ],
+  "entries": [
+    {
+      "id": "OjXWGvGB6_9gQh7btYYhR",
+      "monthyear": "2025-11",
+      "facility": "Mirpur PPF",
+      "step": "Dispensing",
+      "rows": []
+    },
+    {
+      "id": "jndHBRLuK8ZKppYTcalcn",
+      "monthyear": "2025-11",
+      "facility": "Mirpur GMF",
+      "step": "Dispensing",
+      "rows": [
+        {
+          "slNo": 1,
+          "machine": "ff",
+          "manufacturer": "ff",
+          "capacity": "ff",
+          "isActive": "Active"
+        }
+      ]
+    },
+    {
+      "id": "XCRwB6xEIWV-txkBHlu5M",
+      "monthyear": "2025-10",
+      "facility": "Mirpur PPF",
+      "step": "Dispensing",
+      "rows": [
+        {
+          "slNo": 1,
+          "name": "EQ 002",
+          "manufacturer": "Dispensing",
+          "capacityNo": "",
+          "capacityUnit": "",
+          "uom": "",
+          "isActive": "Active",
+          "capacityError": ""
+        },
+        {
+          "slNo": 2,
+          "name": "Dispensing Dummy",
+          "manufacturer": "Dispensing Dummy",
+          "capacityNo": "",
+          "capacityUnit": "",
+          "uom": "",
+          "isActive": "Deactive",
+          "capacityError": ""
+        },
+        {
+          "slNo": 3,
+          "name": "EQ 004",
+          "manufacturer": "xyz",
+          "capacityNo": "1",
+          "capacityUnit": "",
+          "uom": "",
+          "isActive": "Active",
+          "capacityError": ""
+        }
+      ]
+    },
+    {
+      "id": "6q4BZiFMdm51nersNuzeI",
+      "monthyear": "2025-11",
+      "facility": "Mirpur PPF",
+      "step": "Granulation",
+      "rows": []
+    },
+    {
+      "id": "fV5gk3H5dmUsl4-s6HVf3",
+      "monthyear": "2025-11",
+      "facility": "Mirpur PPF",
+      "step": "Compression",
+      "rows": [
+        {
+          "slNo": 1,
+          "name": "EQ 007",
+          "manufacturer": "Sejong",
+          "capacityNo": "",
+          "capacityUnit": "",
+          "uom": "",
+          "isActive": "Active",
+          "capacityError": ""
+        }
+      ]
+    },
+    {
+      "id": "LWFEHMBLjbkJFTgLHxloe",
+      "monthyear": "2025-10",
+      "facility": "Mirpur PPF",
+      "step": "Compression",
+      "rows": [
+        {
+          "slNo": 1,
+          "name": "EQ 007",
+          "manufacturer": "Sejong",
+          "capacityNo": "",
+          "capacityUnit": "",
+          "uom": "",
+          "isActive": "Active",
+          "capacityError": "Only numeric values allowed"
+        }
+      ]
+    }
+  ],
+  "dispensing": [
+    {
+      "id": "zfOX1rnGcqjMYoPaClFRK",
+      "machine": "Mixer A",
+      "monthyear": "2025-11",
+      "rows": [
+        {
+          "slNo": 1,
+          "ProdName": "Algin",
+          "NoBatches": "0",
+          "BatchSizekg": "",
+          "PType": "",
+          "Process": "",
+          "PackSize": "",
+          "BatchSizePcs": "",
+          "TotalProdPcs": "",
+          "TotalProdKg": "",
+          "NoBatchesCampaign": "",
+          "FullCleanRequired": "",
+          "PartialCleanRequired": "",
+          "SettingRequired": "",
+          "BatchSpecificAuxWorkRequired": "",
+          "FullCleanTotalTime": "",
+          "PartialCleanTotalTime": "",
+          "SettingTotalTime": "",
+          "BatchSpecificAuxWorkTotalTime": "",
+          "OtherTimes": "",
+          "UnitDispensingTime": "1",
+          "TotalDispensingTime": "0",
+          "TotalTime": "",
+          "UnitBatchTime": "",
+          "CapacityUtilization3Shifts": "3",
+          "CumulativeCapacity3Shifts": "3",
+          "CapacityUtilization2Shifts": "4",
+          "CumulativeCapacity2Shifts": "4",
+          "CapacityUtilization2Shifts22Days": "5",
+          "CumulativeCapacity2Shifts22Days": "5",
+          "CapacityUtilizationSingleShift": "1",
+          "CumulativeCapacitySingleShift": "1",
+          "BPCode": "",
+          "Comment": ""
+        },
+        {
+          "slNo": 2,
+          "ProdName": "Maxpro",
+          "NoBatches": "1",
+          "BatchSizekg": "",
+          "PType": "",
+          "Process": "",
+          "PackSize": "",
+          "BatchSizePcs": "",
+          "TotalProdPcs": "",
+          "TotalProdKg": "",
+          "NoBatchesCampaign": "",
+          "FullCleanRequired": "",
+          "PartialCleanRequired": "",
+          "SettingRequired": "",
+          "BatchSpecificAuxWorkRequired": "",
+          "FullCleanTotalTime": "",
+          "PartialCleanTotalTime": "",
+          "SettingTotalTime": "",
+          "BatchSpecificAuxWorkTotalTime": "",
+          "OtherTimes": "",
+          "UnitDispensingTime": "1",
+          "TotalDispensingTime": "1",
+          "TotalTime": "",
+          "UnitBatchTime": "",
+          "CapacityUtilization3Shifts": "4",
+          "CumulativeCapacity3Shifts": "7",
+          "CapacityUtilization2Shifts": "7",
+          "CumulativeCapacity2Shifts": "11",
+          "CapacityUtilization2Shifts22Days": "6",
+          "CumulativeCapacity2Shifts22Days": "11",
+          "CapacityUtilizationSingleShift": "2",
+          "CumulativeCapacitySingleShift": "3",
+          "BPCode": "",
+          "Comment": ""
+        }
+      ]
+    },
+    {
+      "id": "EOBNhDmrbq8NcL75QNY2q",
+      "machine": "Mixer A",
+      "monthyear": "2025-10",
+      "rows": [
+        {
+          "slNo": 1,
+          "ProdName": "PLACEBO TABLET (1X28'S)",
+          "NoBatches": "1",
+          "BatchSizekg": "49",
+          "PType": "",
+          "Process": "",
+          "PackSize": "",
+          "BatchSizePcs": "",
+          "TotalProdPcs": "",
+          "TotalProdKg": "",
+          "NoBatchesCampaign": "",
+          "FullCleanRequired": "",
+          "PartialCleanRequired": "",
+          "SettingRequired": "",
+          "BatchSpecificAuxWorkRequired": "",
+          "FullCleanTotalTime": "",
+          "PartialCleanTotalTime": "",
+          "SettingTotalTime": "",
+          "BatchSpecificAuxWorkTotalTime": "",
+          "OtherTimes": "",
+          "UnitDispensingTime": "1",
+          "TotalDispensingTime": "1",
+          "TotalTime": "",
+          "UnitBatchTime": "",
+          "CapacityUtilization3Shifts": "0.01",
+          "CumulativeCapacity3Shifts": "0.01",
+          "CapacityUtilization2Shifts": "0.01",
+          "CumulativeCapacity2Shifts": "0.01",
+          "CapacityUtilization2Shifts22Days": "0.01",
+          "CumulativeCapacity2Shifts22Days": "0.01",
+          "CapacityUtilizationSingleShift": "0.02",
+          "CumulativeCapacitySingleShift": "0.02",
+          "BPCode": "",
+          "Comment": ""
+        },
+        {
+          "slNo": 2,
+          "ProdName": "Bredicon 0.075mg Tabs. 1x28s (HKG0HWCL)",
+          "NoBatches": "1",
+          "BatchSizekg": "50",
+          "PType": "",
+          "Process": "",
+          "PackSize": "",
+          "BatchSizePcs": "",
+          "TotalProdPcs": "",
+          "TotalProdKg": "",
+          "NoBatchesCampaign": "",
+          "FullCleanRequired": "",
+          "PartialCleanRequired": "",
+          "SettingRequired": "",
+          "BatchSpecificAuxWorkRequired": "",
+          "FullCleanTotalTime": "",
+          "PartialCleanTotalTime": "",
+          "SettingTotalTime": "",
+          "BatchSpecificAuxWorkTotalTime": "",
+          "OtherTimes": "",
+          "UnitDispensingTime": "1",
+          "TotalDispensingTime": "1",
+          "TotalTime": "",
+          "UnitBatchTime": "",
+          "CapacityUtilization3Shifts": "0.01",
+          "CumulativeCapacity3Shifts": "0.02",
+          "CapacityUtilization2Shifts": "0.02",
+          "CumulativeCapacity2Shifts": "0.03",
+          "CapacityUtilization2Shifts22Days": "0.02",
+          "CumulativeCapacity2Shifts22Days": "0.03",
+          "CapacityUtilizationSingleShift": "0.04",
+          "CumulativeCapacitySingleShift": "0.06",
+          "BPCode": "",
+          "Comment": ""
+        }
+      ]
+    },
+    {
+      "id": "zsxV461ROZQD4ZN_RW3Ha",
+      "machine": "EQ 002",
+      "monthyear": "2025-10",
+      "rows": [
+        {
+          "slNo": 1,
+          "ProdName": "PLACEBO TABLET (1X28'S)",
+          "NoBatches": "1",
+          "BatchSizekg": "",
+          "PType": "",
+          "Process": "",
+          "PackSize": "",
+          "BatchSizePcs": "",
+          "TotalProdPcs": "",
+          "TotalProdKg": "",
+          "NoBatchesCampaign": "",
+          "FullCleanRequired": "",
+          "PartialCleanRequired": "",
+          "SettingRequired": "",
+          "BatchSpecificAuxWorkRequired": "",
+          "FullCleanTotalTime": "",
+          "PartialCleanTotalTime": "",
+          "SettingTotalTime": "",
+          "BatchSpecificAuxWorkTotalTime": "",
+          "OtherTimes": "",
+          "UnitDispensingTime": "1",
+          "TotalDispensingTime": "1",
+          "TotalTime": "",
+          "UnitBatchTime": "",
+          "CapacityUtilization3Shifts": "0.01",
+          "CumulativeCapacity3Shifts": "0.01",
+          "CapacityUtilization2Shifts": "0.01",
+          "CumulativeCapacity2Shifts": "0.01",
+          "CapacityUtilization2Shifts22Days": "0.01",
+          "CumulativeCapacity2Shifts22Days": "0.01",
+          "CapacityUtilizationSingleShift": "0.02",
+          "CumulativeCapacitySingleShift": "0.02",
+          "BPCode": "",
+          "Comment": ""
+        },
+        {
+          "slNo": 2,
+          "ProdName": "Bredicon 0.075mg Tabs. 1x28s (HKG0HWCL)",
+          "NoBatches": "1",
+          "BatchSizekg": "",
+          "PType": "",
+          "Process": "",
+          "PackSize": "",
+          "BatchSizePcs": "",
+          "TotalProdPcs": "",
+          "TotalProdKg": "",
+          "NoBatchesCampaign": "",
+          "FullCleanRequired": "",
+          "PartialCleanRequired": "",
+          "SettingRequired": "",
+          "BatchSpecificAuxWorkRequired": "",
+          "FullCleanTotalTime": "",
+          "PartialCleanTotalTime": "",
+          "SettingTotalTime": "",
+          "BatchSpecificAuxWorkTotalTime": "",
+          "OtherTimes": "",
+          "UnitDispensingTime": "1",
+          "TotalDispensingTime": "1",
+          "TotalTime": "",
+          "UnitBatchTime": "",
+          "CapacityUtilization3Shifts": "0.01",
+          "CumulativeCapacity3Shifts": "0.02",
+          "CapacityUtilization2Shifts": "0.02",
+          "CumulativeCapacity2Shifts": "0.03",
+          "CapacityUtilization2Shifts22Days": "0.02",
+          "CumulativeCapacity2Shifts22Days": "0.03",
+          "CapacityUtilizationSingleShift": "0.04",
+          "CumulativeCapacitySingleShift": "0.06",
+          "BPCode": "",
+          "Comment": ""
+        }
+      ]
+    }
+  ],
+  "dispensingAuxiliary": [
+    {
+      "id": "6QLtIFxFyCO8_4nu4P06X",
+      "machine": "Mixer A",
+      "monthyear": "2025-11",
+      "rows": [
+        {
+          "BalanceFunctionCheck": "1",
+          "MaterialIssue": "2",
+          "IBCContainerIssue": "3",
+          "MaterialTransfer": "4",
+          "Documentation": "5",
+          "InspectionTime": "6"
+        }
+      ]
+    },
+    {
+      "id": "pbboDgHOiU4ra4ZDdSK2w",
+      "machine": "Mixer A",
+      "monthyear": "2025-10",
+      "rows": [
+        {
+          "BalanceFunctionCheck": "0.25",
+          "MaterialIssue": "0.33",
+          "IBCContainerIssue": "0.33",
+          "MaterialTransfer": "0.42",
+          "Documentation": "0",
+          "InspectionTime": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "lGtCZQ4WUq7rKQti0eTNH",
+      "machine": "EQ 002",
+      "monthyear": "2025-10",
+      "rows": [
+        {
+          "BalanceFunctionCheck": "",
+          "MaterialIssue": "",
+          "IBCContainerIssue": "",
+          "MaterialTransfer": "",
+          "Documentation": "0",
+          "InspectionTime": ""
+        }
+      ]
+    }
+  ],
+  "dispensingSupport": [
+    {
+      "id": "VcAHmAQmZggWK-zgJSTwx",
+      "machine": "Mixer A",
+      "monthyear": "2025-11",
+      "rows": [
+        {
+          "NoOfMachines": "1",
+          "FullCleanTime": "",
+          "PartialCleanTime": "",
+          "BatchAuxTime": "",
+          "SettingTime": "",
+          "Breakdown": "",
+          "DaysInMonth": "",
+          "SingleShiftHour": "",
+          "TwoShiftHour": "",
+          "ThreeShiftHour": "",
+          "NoOfCampaigns": "",
+          "OptionalDays": ""
+        }
+      ]
+    },
+    {
+      "id": "QI1jngoTQTLxhLtejpJVt",
+      "machine": "Mixer A",
+      "monthyear": "2025-10",
+      "rows": [
+        {
+          "NoOfMachines": "1",
+          "FullCleanTime": "0.33",
+          "PartialCleanTime": "1",
+          "BatchAuxTime": "2.17",
+          "SettingTime": "0.5",
+          "Breakdown": "1.05",
+          "DaysInMonth": "26",
+          "SingleShiftHour": "7",
+          "TwoShiftHour": "14",
+          "ThreeShiftHour": "21",
+          "NoOfCampaigns": "",
+          "OptionalDays": "22"
+        }
+      ]
+    },
+    {
+      "id": "z97GFzNlzrOTJTqfUS6XE",
+      "machine": "EQ 002",
+      "monthyear": "2025-10",
+      "rows": [
+        {
+          "NoOfMachines": "1",
+          "FullCleanTime": "0.33",
+          "PartialCleanTime": "1",
+          "BatchAuxTime": "2.17",
+          "SettingTime": "0.5",
+          "Breakdown": "1.05",
+          "DaysInMonth": "26",
+          "SingleShiftHour": "7",
+          "TwoShiftHour": "14",
+          "ThreeShiftHour": "21",
+          "NoOfCampaigns": "",
+          "OptionalDays": "22"
+        }
+      ]
+    }
+  ],
+  "productionPrototype": [
+    {
+      "id": "g2pDdCZAcLk_TqiWftKbW",
+      "location": "Plant A",
+      "facility": "Facility 1",
+      "monthyear": "2025-11",
+      "rows": [
+        {
+          "slNo": 1,
+          "productId": "p2",
+          "productName": "HYRONATE INJECTION 20 MG 2 ML",
+          "generic": "HYALURONATE",
+          "couldStart": false,
+          "comment": ""
+        },
+        {
+          "slNo": 2,
+          "productId": "p1",
+          "productName": "DINOVO TABLET 500 MG",
+          "generic": "NAPROXEN+ESOMEPRAZOLE",
+          "couldStart": true,
+          "comment": ""
+        },
+        {
+          "slNo": 3,
+          "productId": "p1",
+          "productName": "DINOVO TABLET 500 MG",
+          "generic": "NAPROXEN+ESOMEPRAZOLE",
+          "couldStart": true,
+          "comment": ""
+        },
+        {
+          "slNo": 4,
+          "productId": "",
+          "productName": "test",
+          "generic": "ok",
+          "couldStart": false,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "a9EyvP7DnP4PS4nfscZTj",
+      "location": "Mirpur",
+      "facility": "Mirpur GMF",
+      "monthyear": "2025-11",
+      "rows": [
+        {
+          "slNo": 1,
+          "productId": "p1",
+          "productName": "DINOVO TABLET 500 MG",
+          "generic": "NAPROXEN+ESOMEPRAZOLE",
+          "couldStart": false,
+          "plannedStartDate": "",
+          "actualStartDate": "",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "3CjSao19Nk8yboZ4HDycY",
+      "location": "Mirpur",
+      "facility": "Mirpur PPF",
+      "monthyear": "2025-11",
+      "rows": [
+        {
+          "slNo": 1,
+          "productId": "p1",
+          "productName": "DINOVO TABLET 500 MG",
+          "generic": "NAPROXEN+ESOMEPRAZOLE",
+          "couldStart": false,
+          "plannedStartDate": "2025-12-09",
+          "actualStartDate": "2025-12-09",
+          "comment": "Naproxen shortage"
+        },
+        {
+          "slNo": 2,
+          "productId": "p1",
+          "productName": "DINOVO TABLET 500 MG",
+          "generic": "NAPROXEN+ESOMEPRAZOLE",
+          "couldStart": true,
+          "plannedStartDate": "",
+          "actualStartDate": "",
+          "comment": ""
+        }
+      ]
+    }
+  ]
+}

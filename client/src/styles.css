@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* style.css */
+.card {
+  @apply bg-white rounded-md ring-1 ring-slate-300 w-full overflow-hidden;
+  filter:
+    drop-shadow(0 1px 1px rgba(163, 186, 249, 0.25))
+    drop-shadow(0 1px 1px rgba(163, 186, 249, 0.25));
+}
+
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium ring-1 ring-slate-300 hover:bg-slate-50 active:scale-[.99] transition;
+  }
+   .btn-add {
+    @apply inline-flex items-center bg-green-600 hover:bg-green-700 text-white justify-center rounded-xl px-4 py-2 text-sm font-medium ring-1 ring-slate-100  active:scale-[.99] transition;
+  }
+  .btn-primary {
+    @apply bg-brand-500 text-white ring-brand-500 hover:bg-brand-600;
+  }
+  .btn-danger {
+    @apply text-red-600 ring-red-200 hover:bg-red-50;
+  }
+  .table-input {
+    @apply w-full bg-white/50 px-2 py-1 rounded outline-none
+           focus:ring-2 focus:ring-brand-500 focus:bg-white
+           ring-0 transition;
+  }
+  .label {
+    @apply text-sm font-medium text-slate-700;
+  }
+
+  /* Zebra rows + per-row separator + subtle hover/focus */
+  .table-row {
+    @apply border-b border-blue-200 even:bg-white odd:bg-blue-100/50
+           odd:hover:bg-blue-50/60 even:hover:bg-slate-50/60 focus-within:bg-blue-50/60 transition-colors;
+  }
+  .select-wrap {
+    @apply relative;
+  }
+  .select-input {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: none;
+  }
+  .select-caret {
+    @apply pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-slate-600;
+    line-height: 0;
+  }
+  .select-caret svg {
+  width: 18px;   
+  height: 18px;
+}
+  .select-input:focus + .select-caret {
+    @apply text-slate-800;
+  }
+
+  /* Thin scrollbar for all tables */
+.table-scroll::-webkit-scrollbar {
+  height: 6px; 
+     
+}
+
+.table-scroll::-webkit-scrollbar-track {
+  background: #e5e7eb; /* gray-200 */
+  border-radius: 4px;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  background: #9ca3af; /* gray-400 */
+  border-radius: 4px;
+}
+
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* gray-500 */
+}
+
+/* Ensure the height is consistent for all form inputs */
+
+
+}
